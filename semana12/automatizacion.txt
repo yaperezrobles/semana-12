@@ -1,0 +1,12 @@
+Evento:
+Se registra una nueva causa en la plataforma.
+
+Mensaje:
+"Nueva causa registrada correctamente. Ya está disponible para recibir apoyos ciudadanos."
+
+Información que NO debe enviarse:
+- Números de cédula.
+- Direcciones.
+- Teléfonos.
+- Correos electrónicos.
+- Comentarios privados o información sensible de los usuarios.

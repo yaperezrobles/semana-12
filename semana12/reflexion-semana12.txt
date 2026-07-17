@@ -1,0 +1,13 @@
+Durante este curso aprendí que la tecnología puede convertirse en una 
+herramienta muy importante para fortalecer la participación ciudadana y 
+la organización comunitaria. Comprendí que desarrollar una solución no 
+consiste solamente en programar, sino en escuchar las necesidades de 
+las personas y responder a problemas reales. También aprendí la 
+importancia de proteger los datos personales y utilizar buenas 
+prácticas de seguridad. Conocí cómo funcionan las bases de datos, 
+las API, la automatización y la generación de documentos para 
+facilitar los procesos. Además, entendí que herramientas como 
+"Petición en 3 Clics" pueden acercar a la ciudadanía a las instituciones 
+y fortalecer la exigibilidad democrática. Este curso me permitió ver que 
+la tecnología tiene un gran impacto social cuando se diseña pensando en 
+la comunidad, la transparencia y la participación de todos.
